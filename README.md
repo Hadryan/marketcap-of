@@ -77,12 +77,6 @@ Feel free to contribute, any contributions you make are **greatly appreciated**.
 4. Push to the Branch (`git push origin feature/YourFeature`)
 5. Open a Pull Request
 
-<!-- CONTACT -->
-
-## Contact
-
-Emil Neander - emil.neander@gmail.com
-
 <!-- Packages -->
 
 ## Packages
